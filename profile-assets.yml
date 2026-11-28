@@ -1,0 +1,55 @@
+name: Atualizar imagens do perfil
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-assets.yml
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: profile-assets
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Gerar o gráfico Galaga
+        uses: abozanona/pacman-contribution-graph@v5.0.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: galaga
+
+      - name: Gerar o cartão de estatísticas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=dracula&locale=en
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: 'true'
+
+      - name: Conferir os arquivos gerados
+        run: |
+          test -s dist/stats.svg
+          test -s dist/galaga-contribution-graph.svg
+          test -s dist/galaga-contribution-graph-dark.svg
+
+      - name: Publicar os SVGs na branch profile-assets
+        uses: crazy-max/ghaction-github-pages@v5.0.0
+        with:
+          target_branch: profile-assets
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
