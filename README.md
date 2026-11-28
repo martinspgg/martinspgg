@@ -1,36 +1,40 @@
-# Olá, eu sou o Pedro Martins! 👋
----
+<h1 align="center">Olá, eu sou o Pedro 👋</h1>
 
-### 💻 Sobre Mim
-- 🔭 Atualmente trabalhando na **Viniplast Lonas Indústria & Comércio**
-- 🌱 Estudando profundamente **Engenharia de Software** 
----
+<p align="center">
+	Estudante de Engenharia de Software · Centro Universitário Nossa Senhora do Patrocínio (CEUNSP - Salto) <br/>
+	📍 São Roque, SP
+</p>
 
-### 🛠️ Tecnologias e Ferramentas
-<div align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white" />
-</div>
+<p align="center">
+  <a href=""><img src="https://img.shields.io/badge/🌐_Ver_portf%C3%B3lio_interativo-4f46e5?style=for-the-badge"></a>
+  <a href="mailto:pedrohenriquemgil2007@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
----
+## 🛠️ Skills
 
-<!-- ### 📊 Estatísticas de Contribuição
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MartinsPG/MartinsPG/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MartinsPG/MartinsPG/output/github-contribution-grid-snake.svg">
-  <img alt="Github snake game" src="https://raw.githubusercontent.com/MartinsPG/MartinsPG/output/github-contribution-grid-snake.svg">
-</picture>
----
--->
-### 📫 Como me encontrar
-<div align="left">
-  <a href="mailto:pedrohenriquemgil2007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/www.linkedin.com/in/pedro-martins15">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,html,css,react,postgres">
+</p>
+
+ ## 🚀 Projetos
+ 
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [job-finder-bot](https://github.com/Koban07/job-finder-bot) | Sistema de controle financeiro | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
+| [jogo-adivinha-o](https://github.com/Koban07/jogo-adivinha-o) | Gestão de Estoque | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
+
+## 🎓 Formação e cursos
+
+- *Engenharia de Software* — em andamento
+
+## 📚 Estudando agora
+
+- React 
+- Node.js 
+- MSSQL 
+- ADVPL TOTVS Protheus 
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=martinspgg&show_icons=true&hide_border=true">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martinspgg&layout=compact&hide_border=true">
+</p>
