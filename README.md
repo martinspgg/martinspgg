@@ -64,7 +64,7 @@ Uma das coisas que mais gosto no trabalho com ERP é entender a rotina de quem u
 <table>
   <tr>
     <td valign="top">
-      <strong><a href="URL_DO_REPOSITORIO_1">Meu Financeiro</a></strong>
+      <strong><a href="https://github.com/martinspgg/meufinanceiro.git">Meu Financeiro</a></strong>
       <p>Gerenciamento de gastos mensais com cartão de crédito e débito. Aplicação que conecta seus bancos mais usados, e gerencia seus gastos diariamente. 
          Geração de relatórios, dashboards e IA integrada que analisa e planeja seus gastos.</p>
       <code>Node.js</code> <code>Express</code> <code>React</code> <code>PostgreSQL</code>
