@@ -6,7 +6,7 @@
 </p>
 
 <p>
-  Estudo Engenharia de Software no CEUNSP. Hoje, meu foco é o desenvolvimento em ADVPL para o ERP TOTVS Protheus, mas também trabalho com Node.js e SQL Server.
+  Estudo Engenharia de Software no CEUNSP. Hoje, meu foco é o desenvolvimento em ADVPL e SQL Server para o ERP TOTVS Protheus, mas também trabalho com Node.js e PostgreSQL.
 
 Uma das coisas que mais gosto no trabalho com ERP é entender a rotina de quem usa o sistema. Às vezes, um ajuste pequeno no código já poupa várias etapas que alguém precisa repetir todo dia. É esse tipo de problema que gosto de resolver.
 </p>
