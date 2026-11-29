@@ -1,5 +1,4 @@
-<img width="1200" height="294" alt="download" src="https://github.com/user-attachments/assets/b2b49e2f-5374-4970-8b68-8e0a5f26f451" /> <br/>
-
+<img width="2560" height="720" alt="download" src="https://github.com/user-attachments/assets/1c113db4-60dc-4380-9d75-4d00caf018c0" />
 
 <p>
   Estudante de Engenharia de Software · Centro Universitário Nossa Senhora do Patrocínio (CEUNSP - Salto)<br>
@@ -35,6 +34,10 @@ Uma das coisas que mais gosto no trabalho com ERP é entender a rotina de quem u
 
 <table>
   <tr>
+    <th scope="row" align="left">Linguagens</th>
+    <td>ADVPL / JavaScript / SQL</td>
+  </tr>
+  <tr>
     <th scope="row" align="left">ERP</th>
     <td>TOTVS Protheus / ADVPL</td>
   </tr>
@@ -49,6 +52,10 @@ Uma das coisas que mais gosto no trabalho com ERP é entender a rotina de quem u
   <tr>
     <th scope="row" align="left">Front-end</th>
     <td>React / JavaScript / HTML5 / CSS3</td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Controle de versão</th>
+    <td>Git  /   GitHub</td>
   </tr>
 </table>
 
