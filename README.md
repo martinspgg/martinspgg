@@ -76,10 +76,10 @@ Uma das coisas que mais gosto no trabalho com ERP é entender a rotina de quem u
   <img src="https://streak-stats.demolab.com?user=martinspgg&amp;locale=en&amp;mode=daily&amp;theme=dracula&amp;border_radius=5" height="150" alt="Sequência de contribuições no GitHub">
 </p>
 
-<!-- <picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/martinspgg/martinspgg/profile-assets/galaga-contribution-graph-dark.svg">
   <img src="https://raw.githubusercontent.com/martinspgg/martinspgg/profile-assets/galaga-contribution-graph.svg" width="100%" alt="Gráfico animado de contribuições no estilo Galaga">
-</picture> -->
+</picture> 
 
 <!-- <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=martinspgg.martinspgg" alt="Contador de visitas">
