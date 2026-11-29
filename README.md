@@ -1,4 +1,4 @@
-<img width="2560" height="720" alt="download" src="https://github.com/user-attachments/assets/1c113db4-60dc-4380-9d75-4d00caf018c0" />
+<img width="2560" height="720" alt="download" src="https://github.com/user-attachments/assets/1c113db4-60dc-4380-9d75-4d00caf018c0" /> <br/>
 
 <p>
   Estudante de Engenharia de Software · Centro Universitário Nossa Senhora do Patrocínio (CEUNSP - Salto)<br>
